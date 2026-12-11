@@ -1,0 +1,258 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>SHOH BARBERSHOP — Onlayn Navbat va Telegram Bot</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Playfair+Display:wght@600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="/static/style.css" />
+  <style>[hidden] { display: none !important; }</style>
+</head>
+<body>
+  <!-- Navigation -->
+  <header class="navbar">
+    <div class="container nav-inner">
+      <a href="#top" class="brand">
+        <span class="brand-mark">S</span>
+        <span id="navShopName">SHOH BARBERSHOP</span>
+      </a>
+      <nav class="nav-links" id="navLinks">
+        <a href="#services">Xizmatlar</a>
+        <a href="#barbers">Ustalar</a>
+        <a href="#booking">Navbat olish</a>
+        <a href="#tracker">Bronni tekshirish</a>
+        <a href="#contact">Aloqa</a>
+      </nav>
+      <div class="nav-actions">
+        <a href="#booking" class="btn btn-gold btn-sm">Navbat olish</a>
+        <button class="menu-toggle" id="menuToggle" aria-label="Menyu">☰</button>
+      </div>
+    </div>
+  </header>
+  <!-- Hero Section -->
+  <section class="hero" id="top">
+    <div class="container hero-grid">
+      <div class="hero-content">
+        <div class="badge">💈 Premium Barbershop • Telegram Bot integratsiyasi</div>
+        <h1 id="heroTitle">Erkaklar uslubi va mukammal parvarish markazi</h1>
+        <p class="hero-desc" id="heroTagline">
+          Klassik an'ana va zamonaviy uslub uyg'unligi. Onlayn navbat oling va Telegram bot orqali real vaqtda tasdiq hamda eslatmalarni qabul qiling.
+        </p>
+        <div class="hero-cta">
+          <a href="#booking" class="btn btn-gold">📅 Onlayn navbat olish</a>
+          <a href="#tracker" class="btn btn-outline" id="heroBotBtn">✈️ Telegram Bot orqali kuzatish</a>
+        </div>
+        <div class="hero-meta">
+          <div class="meta-item">
+            <span class="meta-label">Ish vaqti</span>
+            <strong id="heroWorkHours">09:00 - 21:00</strong>
+          </div>
+          <div class="meta-item">
+            <span class="meta-label">Tezkor tasdiq</span>
+            <strong>Telegram Bot 24/7</strong>
+          </div>
+          <div class="meta-item">
+            <span class="meta-label">Aloqa</span>
+            <strong id="heroPhone">+998 90 000 00 00</strong>
+          </div>
+        </div>
+      </div>
+
+      <div class="hero-card">
+        <div class="hero-card-badge">TELEGRAM BOT INTEGRATSIYASI</div>
+        <h3>Qanday ishlaydi?</h3>
+        <ol class="steps-list">
+          <li>
+            <span class="step-num">01</span>
+            <div>
+              <strong>Saytda xizmat va vaqtni tanlang</strong>
+              <p>Bo'sh soatlar real vaqtda bazadan tekshiriladi.</p>
+            </div>
+          </li>
+          <li>
+            <span class="step-num">02</span>
+            <div>
+              <strong>Telegram Bot adminga xabar yuboradi</strong>
+              <p>Usta yoki admin 1 bosishda bronni tasdiqlaydi.</p>
+            </div>
+          </li>
+          <li>
+            <span class="step-num">03</span>
+            <div>
+              <strong>Sizga Telegramda bildirishnoma keladi</strong>
+              <p>Holat o'zgarishi va eslatmalar darhol Telegramga tushadi.</p>
+            </div>
+          </li>
+        </ol>
+      </div>
+    </div>
+  </section>
+
+  <!-- Services Section -->
+  <section class="section" id="services">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">XIZMATLAR VA NARXLAR</span>
+        <h2>Har bir detalga e'tibor</h2>
+        <p>Istalgan xizmatni tanlab darhol onlayn navbatga yozilishingiz mumkin.</p>
+      </div>
+      <div class="cards-grid" id="servicesGrid">
+        <div class="skeleton-card">Yuklanmoqda...</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Barbers Section -->
+  <section class="section section-alt" id="barbers">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">JAMOAMIZ</span>
+        <h2>Tajribali ustalar</h2>
+        <p>O'zingizga yoqqan ustani tanlang — tizim uning bo'sh vaqtlarini ko'rsatadi.</p>
+      </div>
+      <div class="barbers-grid" id="barbersGrid">
+        <div class="skeleton-card">Yuklanmoqda...</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Booking Section -->
+  <section class="section" id="booking">
+    <div class="container booking-layout">
+      <div class="booking-info">
+        <span class="eyebrow">ONLAYN NAVBAT</span>
+        <h2>Qulay vaqtingizni band qiling</h2>
+        <p>
+          Ma'lumotlaringizni kiriting — so'rovingiz darhol Telegram bot orqali administratorga yetkaziladi va sizga unikal bron kodi beriladi.
+        </p>
+        <div class="summary-box" id="bookingSummary">
+          <h4>Tanlangan parametrlar</h4>
+          <div class="summary-row"><span>Xizmat:</span><strong id="sumService">Tanlanmagan</strong></div>
+          <div class="summary-row"><span>Usta:</span><strong id="sumBarber">Tanlanmagan</strong></div>
+          <div class="summary-row"><span>Sana va vaqt:</span><strong id="sumDateTime">Tanlanmagan</strong></div>
+          <div class="summary-row total"><span>Narxi:</span><strong id="sumPrice">0 so'm</strong></div>
+        </div>
+      </div>
+
+      <form class="booking-form" id="bookingForm">
+        <div class="form-row">
+          <div class="field">
+            <label for="serviceSelect">Xizmat turi *</label>
+            <select id="serviceSelect" required></select>
+          </div>
+          <div class="field">
+            <label for="barberSelect">Usta *</label>
+            <select id="barberSelect" required></select>
+          </div>
+        </div>
+
+        <div class="form-row">
+          <div class="field">
+            <label for="dateInput">Sana *</label>
+            <input type="date" id="dateInput" required />
+          </div>
+          <div class="field">
+            <label>Bo'sh vaqtni tanlang *</label>
+            <div class="slots-grid" id="slotsGrid">
+              <span class="muted">Avval usta va sanani tanlang</span>
+            </div>
+            <input type="hidden" id="timeInput" required />
+          </div>
+        </div>
+
+        <div class="form-row">
+          <div class="field">
+            <label for="nameInput">Ismingiz *</label>
+            <input type="text" id="nameInput" placeholder="Masalan: Jasur" required minlength="2" />
+          </div>
+          <div class="field">
+            <label for="phoneInput">Telefon raqamingiz *</label>
+            <input type="tel" id="phoneInput" placeholder="+998 90 123 45 67" required minlength="9" />
+          </div>
+        </div>
+
+        <div class="form-row">
+          <div class="field">
+            <label for="tgInput">Telegram username (ixtiyoriy)</label>
+            <input type="text" id="tgInput" placeholder="@username" />
+          </div>
+          <div class="field">
+            <label for="notesInput">Qo'shimcha izoh (ixtiyoriy)</label>
+            <input type="text" id="notesInput" placeholder="Masalan: Fade uslubida" />
+          </div>
+        </div>
+
+        <div class="form-alert" id="formAlert" hidden></div>
+
+        <button type="submit" class="btn btn-gold btn-full" id="submitBtn">
+          ✅ Navbatni band qilish
+        </button>
+      </form>
+    </div>
+  </section>
+
+  <!-- Booking Status Tracker -->
+  <section class="section section-alt" id="tracker">
+    <div class="container tracker-box">
+      <div class="section-head">
+        <span class="eyebrow">BRON HOLATI</span>
+        <h2>Navbatingizni tekshiring</h2>
+        <p>Bron kodingizni (masalan: <code>BR-1001</code>) yoki telefon raqamingizni kiriting.</p>
+      </div>
+      <form class="tracker-form" id="trackerForm">
+        <input type="text" id="trackerInput" placeholder="BR-1001 yoki +998 90 123 45 67" required />
+        <button type="submit" class="btn btn-gold">🔎 Tekshirish</button>
+      </form>
+      <div class="tracker-results" id="trackerResults"></div>
+    </div>
+  </section>
+
+  <!-- Contact Footer -->
+  <footer class="footer" id="contact">
+    <div class="container footer-grid">
+      <div>
+        <h3 id="footerShopName">SHOH BARBERSHOP</h3>
+        <p id="footerTagline">Klassik an'ana va zamonaviy uslub uyg'unligi.</p>
+      </div>
+      <div>
+        <h4>Manzil va Ish vaqti</h4>
+        <p id="footerAddress">[Manzilingiz]</p>
+        <p id="footerHours">Har kuni: 09:00 - 21:00</p>
+      </div>
+      <div>
+        <h4>Aloqa va Telegram</h4>
+        <p id="footerPhone">+998 90 000 00 00</p>
+        <a href="#" id="footerBotLink" target="_blank" rel="noopener" class="bot-link" hidden>
+          ✈️ Telegram Botga o'tish
+        </a>
+      </div>
+    </div>
+    <div class="container footer-bottom">
+      <span>© 2026 <span id="copyrightName">SHOH BARBERSHOP</span>. Barcha huquqlar himoyalangan.</span>
+      <span>Render.com + Telegram Bot integratsiyasi</span>
+    </div>
+  </footer>
+
+  <!-- Success Modal -->
+  <div class="modal-backdrop" id="successModal" hidden>
+    <div class="modal-card">
+      <button class="modal-close" id="closeModal" aria-label="Yopish">×</button>
+      <div class="modal-icon">✅</div>
+      <h3>Navbatingiz qabul qilindi!</h3>
+      <p class="modal-sub">So'rovingiz administratorga Telegram orqali yuborildi.</p>
+      <div class="modal-code" id="modalCode">BR-1001</div>
+      <div class="modal-details" id="modalDetails"></div>
+      <div class="modal-actions">
+        <a href="#" id="modalTgLink" target="_blank" rel="noopener" class="btn btn-gold btn-full" hidden>
+          ✈️ Telegram Botda kuzatish (Bildirishnoma olish)
+        </a>
+        <button type="button" class="btn btn-outline btn-full" id="modalDoneBtn">Yopish</button>
+      </div>
+    </div>
+  </div>
+
+  <script src="/static/app.js"></script>
+</body>
+</html>
